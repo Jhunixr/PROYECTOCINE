@@ -1,0 +1,333 @@
+.admin-container {
+  min-height: 100vh;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.admin-header {
+  margin-bottom: 40px;
+}
+
+.page-title {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 2.5rem;
+  font-family: 'Roboto Condensed', sans-serif;
+  color: var(--cinerama-gold);
+  text-align: center;
+  justify-content: center;
+}
+
+.page-title mat-icon {
+  font-size: 2.5rem;
+  color: var(--cinerama-red-bright);
+}
+
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 60px 20px;
+  text-align: center;
+  min-height: 50vh;
+}
+
+.loading-container p {
+  margin-top: 20px;
+  font-size: 1.1rem;
+  color: var(--cinerama-text-secondary);
+}
+
+.admin-content {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+/* Estadísticas */
+.estadisticas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.stat-card {
+  background: var(--cinerama-card-bg);
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  border: 1px solid var(--cinerama-border);
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  transition: all 0.3s ease;
+}
+
+.stat-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+}
+
+.stat-card mat-icon {
+  font-size: 3rem;
+  color: var(--cinerama-red-bright);
+}
+
+.stat-info h3 {
+  color: var(--cinerama-gold);
+  font-size: 2.5rem;
+  margin: 0;
+  font-family: 'Roboto Condensed', sans-serif;
+}
+
+.stat-info p {
+  color: var(--cinerama-text-secondary);
+  margin: 5px 0 0 0;
+  font-size: 1.1rem;
+}
+
+/* Acciones rápidas */
+.acciones-rapidas {
+  background: var(--cinerama-card-bg);
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  border: 1px solid var(--cinerama-border);
+}
+
+.acciones-rapidas h2 {
+  color: var(--cinerama-gold);
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  font-family: 'Roboto Condensed', sans-serif;
+}
+
+.acciones-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.acciones-grid button {
+  height: 60px;
+  font-size: 1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.acciones-grid button:first-child {
+  background: linear-gradient(45deg, var(--cinerama-red-dark), var(--cinerama-red-bright));
+  color: white;
+}
+
+.acciones-grid button:first-child:hover {
+  background: linear-gradient(45deg, var(--cinerama-red-bright), var(--cinerama-red-dark));
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(255, 26, 26, 0.3);
+}
+
+/* Gestión tabs */
+.gestion-tabs {
+  background: var(--cinerama-card-bg);
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+  border: 1px solid var(--cinerama-border);
+}
+
+.tab-content {
+  padding: 30px 0;
+  color: var(--cinerama-text-primary);
+}
+
+.tab-content h3 {
+  color: var(--cinerama-gold);
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+  font-family: 'Roboto Condensed', sans-serif;
+}
+
+/* Gestión de Salas */
+.salas-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.sala-form-container {
+  background: var(--cinerama-bg-secondary);
+  border-radius: 10px;
+  padding: 25px;
+  margin-bottom: 30px;
+  border: 1px solid var(--cinerama-border);
+}
+
+.sala-form-container h4 {
+  color: var(--cinerama-gold);
+  margin-bottom: 20px;
+  font-family: 'Roboto Condensed', sans-serif;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.full-width {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.salas-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.no-data {
+  text-align: center;
+  padding: 60px 20px;
+  color: var(--cinerama-text-secondary);
+}
+
+.no-data mat-icon {
+  font-size: 4rem;
+  color: var(--cinerama-red-bright);
+  margin-bottom: 20px;
+}
+
+.sala-card {
+  background: var(--cinerama-bg-secondary);
+  border-radius: 10px;
+  padding: 20px;
+  border: 1px solid var(--cinerama-border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+
+.sala-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  border-color: var(--cinerama-red-bright);
+}
+
+.sala-info {
+  flex: 1;
+}
+
+.sala-info h4 {
+  color: var(--cinerama-gold);
+  font-size: 1.4rem;
+  margin-bottom: 15px;
+  font-family: 'Roboto Condensed', sans-serif;
+}
+
+.sala-details {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.sala-details span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--cinerama-text-primary);
+  font-size: 0.95rem;
+}
+
+.sala-details mat-icon {
+  font-size: 1.2rem;
+  color: var(--cinerama-red-bright);
+}
+
+.sala-details .activa {
+  color: #4caf50;
+}
+
+.sala-details .inactiva {
+  color: #f44336;
+}
+
+.sala-descripcion {
+  color: var(--cinerama-text-secondary);
+  font-size: 0.9rem;
+  margin-top: 10px;
+  margin-bottom: 0;
+}
+
+.sala-actions {
+  display: flex;
+  gap: 10px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .admin-container {
+    padding: 15px;
+  }
+  
+  .page-title {
+    font-size: 2rem;
+  }
+  
+  .estadisticas-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .acciones-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .stat-card {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+/* Estilos para tabs */
+::ng-deep .mat-mdc-tab-group {
+  .mat-mdc-tab-header {
+    border-bottom: 2px solid var(--cinerama-border);
+  }
+  
+  .mat-mdc-tab {
+    color: var(--cinerama-text-secondary);
+    font-weight: 500;
+  }
+  
+  .mat-mdc-tab.mdc-tab--active {
+    color: var(--cinerama-red-bright);
+  }
+  
+  .mat-mdc-tab-ripple {
+    background-color: var(--cinerama-red-bright);
+  }
+  
+  .mat-mdc-ink-bar {
+    background-color: var(--cinerama-red-bright);
+  }
+}
+
+
+
+
